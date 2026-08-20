@@ -1,0 +1,8 @@
+{
+  "name": "BitPulse",
+  "description": "Advanced health & biometric recovery monitor with universal smartwatch BLE connectivity, Woop-style recovery & strain scoring, sleep tracking, and AI health coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

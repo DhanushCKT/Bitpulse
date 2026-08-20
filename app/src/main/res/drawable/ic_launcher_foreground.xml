@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Glowing Bit Pulse Outer Ring Arc (66dp safe-zone centered at 54,54) -->
+    <path
+        android:pathData="M54,26 C69.46,26 82,38.54 82,54 C82,69.46 69.46,82 54,82 C38.54,82 26,69.46 26,54 C26,46.5 29,39.7 34,34.7"
+        android:strokeWidth="4.2"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="26"
+                android:startY="26"
+                android:endX="82"
+                android:endY="82"
+                android:type="linear">
+                <item android:color="#60A5FA" android:offset="0.0" />
+                <item android:color="#38BDF8" android:offset="0.4" />
+                <item android:color="#00F0FF" android:offset="0.8" />
+                <item android:color="#10B981" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Digital Bit Circuit Node Square in Top-Right -->
+    <path
+        android:pathData="M72,32 L78,32 L78,38 L72,38 Z"
+        android:fillColor="#38BDF8" />
+
+    <!-- Bit Pulse High-Energy Waveform ECG Line -->
+    <path
+        android:pathData="M23,54 L36,54 L41,43 L46,65 L53,30 L60,68 L64,48 L68,54 L85,54"
+        android:strokeWidth="3.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="23"
+                android:startY="54"
+                android:endX="85"
+                android:endY="54"
+                android:type="linear">
+                <item android:color="#60A5FA" android:offset="0.0" />
+                <item android:color="#38BDF8" android:offset="0.3" />
+                <item android:color="#FFFFFF" android:offset="0.55" />
+                <item android:color="#00F0FF" android:offset="0.8" />
+                <item android:color="#10B981" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Glowing Bit Node Apex Dot at R-Wave Peak -->
+    <path
+        android:pathData="M53,27 A3,3 0 1,1 53,33 A3,3 0 1,1 53,27"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Secondary Pulse Node Dot at T-wave entry -->
+    <path
+        android:pathData="M64,48 A2,2 0 1,1 64,52 A2,2 0 1,1 64,48"
+        android:fillColor="#00F0FF" />
+</vector>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- Outer Bit Bio-Ring Arc -->
+    <path
+        android:pathData="M24,6 C33.94,6 42,14.06 42,24 C42,33.94 33.94,42 24,42 C14.06,42 6,33.94 6,24 C6,19.2 8,14.8 11.2,11.6"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="6"
+                android:startY="6"
+                android:endX="42"
+                android:endY="42"
+                android:type="linear">
+                <item android:color="#60A5FA" android:offset="0.0" />
+                <item android:color="#38BDF8" android:offset="0.5" />
+                <item android:color="#00F0FF" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Digital Bit Square Accent -->
+    <path
+        android:pathData="M35,11 L39,11 L39,15 L35,15 Z"
+        android:fillColor="#38BDF8" />
+
+    <!-- Pulse Waveform ECG Track -->
+    <path
+        android:pathData="M5,24 L14,24 L17,17 L21,31 L25,10 L29,33 L32,20 L35,24 L43,24"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="5"
+                android:startY="24"
+                android:endX="43"
+                android:endY="24"
+                android:type="linear">
+                <item android:color="#60A5FA" android:offset="0.0" />
+                <item android:color="#FFFFFF" android:offset="0.5" />
+                <item android:color="#00F0FF" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Pulse Peak Sparkle Dot -->
+    <path
+        android:pathData="M25,8 A2,2 0 1,1 25,12 A2,2 0 1,1 25,8"
+        android:fillColor="#FFFFFF" />
+</vector>
